@@ -1,0 +1,8 @@
+{
+  "date_utc": "2026-12-15T05:35:47.780752+00:00",
+  "original_hash": "6b4de6d483f07046ad3dc712c7d8ef5cfbd832a57aa8c0b389f909dc0097cab3",
+  "corrected_hash": "d3c14ed163725703d24fd0a1dc17049bae96c9267b5ab2a1113259c21f1795c9",
+  "reason": "Bristle deflection was projected at the first substep after an exogenous friction decrement. At the left endpoint this left up to 0.13817 N above the new elastic cap in the common cohort. Project before sampling or integration.",
+  "scope": "Repeat exactly the previously specified 106 closed loops, all receiving the time-varying adhesion input. No changes to speed selection, controller, sensor limits, seeds, physical domain, comparisons or failure accounting. Constant-friction physical stress tests are unchanged.",
+  "preserved": "First attempt saved separately, including every raw event and all diagnostics."
+}

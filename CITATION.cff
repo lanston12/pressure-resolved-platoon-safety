@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this simulation software and identify the version used."
+type: software
+title: "Pressure-Resolved Braking Recoverability and Executable Safety Contracts for Heterogeneous Vehicle Platoons Under Asynchronous Control"
+authors:
+  - family-names: Feng
+    given-names: Jianbo
+  - family-names: Ren
+    given-names: Hongbin
+  - family-names: Guo
+    given-names: Bingying
+  - family-names: Fan
+    given-names: Jie
+  - family-names: Wang
+    given-names: Yanxue
+  - family-names: Guo
+    given-names: Zhenkun
+repository-code: "https://github.com/lanston12/pressure-resolved-platoon-safety"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+abstract: "Simulation code and results for vehicle platoons. The data in configs and results are separately licensed under CC BY 4.0."

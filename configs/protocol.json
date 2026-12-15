@@ -1,0 +1,199 @@
+{
+  "version": "R9.0",
+  "frozen_utc": "2026-12-15T05:31:15.596242+00:00",
+  "population": "Illustrative two-axle truck. Same independently integrated ten states, no parking reset. No HIL.",
+  "source": "R8 diagnoses are development evidence only.",
+  "seeds": [
+    930001,
+    930002,
+    930003,
+    930004,
+    930005,
+    930006,
+    930007,
+    930008,
+    930009,
+    930010
+  ],
+  "physical_seeds": [
+    920001,
+    920002,
+    920003,
+    920004,
+    920005,
+    920006,
+    920007,
+    920008,
+    920009,
+    920010,
+    920011,
+    920012,
+    920013,
+    920014,
+    920015,
+    920016,
+    920017,
+    920018,
+    920019,
+    920020,
+    920021,
+    920022,
+    920023,
+    920024
+  ],
+  "physical_groups": [
+    "8 nominal",
+    "6 reversals",
+    "6 nonzero-pressure low speed",
+    "4 outside prior: friction or gain change"
+  ],
+  "physical_gaps": [
+    24,
+    32,
+    40,
+    44
+  ],
+  "physical_sampling_s": 0.002,
+  "physical_duration_s": 16,
+  "methods": [
+    "split_cal_deadline",
+    "net_cal_tail",
+    "net_cal_fixed",
+    "net_cal_deadline"
+  ],
+  "physical_methods": [
+    "split_prior",
+    "net_prior",
+    "net_conditioned"
+  ],
+  "grid_screen": [
+    {
+      "nominal_speed": 22.0,
+      "mode": "split1",
+      "worst_closure": 61.21593673454468,
+      "guaranteed_gap_required": 65.45593673454468
+    },
+    {
+      "nominal_speed": 22.0,
+      "mode": "net0",
+      "worst_closure": 52.55265568019118,
+      "guaranteed_gap_required": 56.79265568019118
+    },
+    {
+      "nominal_speed": 20.0,
+      "mode": "split1",
+      "worst_closure": 51.564632638864744,
+      "guaranteed_gap_required": 55.804632638864746
+    },
+    {
+      "nominal_speed": 20.0,
+      "mode": "net0",
+      "worst_closure": 44.687678896875106,
+      "guaranteed_gap_required": 48.92767889687511
+    },
+    {
+      "nominal_speed": 18.0,
+      "mode": "split1",
+      "worst_closure": 42.79199726340607,
+      "guaranteed_gap_required": 47.03199726340607
+    },
+    {
+      "nominal_speed": 18.0,
+      "mode": "net0",
+      "worst_closure": 37.506656637009456,
+      "guaranteed_gap_required": 41.74665663700946
+    },
+    {
+      "nominal_speed": 16.0,
+      "mode": "split1",
+      "worst_closure": 34.8946091343505,
+      "guaranteed_gap_required": 39.134609134350505
+    },
+    {
+      "nominal_speed": 16.0,
+      "mode": "net0",
+      "worst_closure": 31.001507214081077,
+      "guaranteed_gap_required": 35.241507214081075
+    },
+    {
+      "nominal_speed": 14.0,
+      "mode": "split1",
+      "worst_closure": 27.8687215112213,
+      "guaranteed_gap_required": 32.1087215112213
+    },
+    {
+      "nominal_speed": 14.0,
+      "mode": "net0",
+      "worst_closure": 25.166514500692106,
+      "guaranteed_gap_required": 29.406514500692104
+    },
+    {
+      "nominal_speed": 12.0,
+      "mode": "split1",
+      "worst_closure": 21.71831187334696,
+      "guaranteed_gap_required": 25.958311873346958
+    },
+    {
+      "nominal_speed": 12.0,
+      "mode": "net0",
+      "worst_closure": 19.998270099164262,
+      "guaranteed_gap_required": 24.23827009916426
+    }
+  ],
+  "common_speed": 16.0,
+  "selection": "Largest speed on 22,20,18,16,14,12 m/s grid passing both analytic controllers with 40 m gap minus .24 m, initial +/- .28 m/s, pressure [0,.095], drive [0,.08], rolling and prior boxes for every link. No seed inputs.",
+  "scenes": {
+    "E": 40,
+    "F": 44
+  },
+  "design": "80 common-domain attempts. Same first seed additionally: 8 original 22 m/s runs at 40/44 m, 4 extension F at 18 m/s, 8 E at 24/32 m at common speed, 6 F fault runs with M4. No exclusions. No new measured-time cohort. R8 timing evidence kept separate.",
+  "clock_ms": {
+    "sense_slack": 2,
+    "scheduler": 5,
+    "delay": [
+      10,
+      30
+    ],
+    "hold": 20,
+    "ready": 80,
+    "prelude": 150,
+    "step": 5,
+    "period": 100
+  },
+  "net": "One shared-load/share momentum hull",
+  "split": "Independent axle minima, parent + 2x2 static-share cross-product",
+  "stats": "E/F equal within each seed then 10 paired differences, two-sided descriptive 95% Student intervals, no multiplicity adjustment.",
+  "certifier": {
+    "h": 0.04,
+    "queries": 16,
+    "cells": 30000,
+    "vc": 3.2,
+    "slip": 4.5,
+    "rho": 1.3,
+    "n": [
+      2.94,
+      5.96
+    ],
+    "wheel_ratios": [
+      0.034,
+      0.062
+    ],
+    "residual_rule": "No empirical graph residual. Projected momentum + shifted storage, irreversible full-brake tail. Audit legacy excursions separately."
+  },
+  "history": "Two 5 s episodes, 2 ms grid, 2 ms channel age, endpoint encoders +/-0.05 m/s. Full time-varying disturbance. See conditioning.py.",
+  "duration": 24,
+  "dt": 0.005,
+  "substep": 0.0005,
+  "source_sha256": {
+    "checks/quick_check.py": "6b1a20fafb93fc74752e14c4282498481ec092836e800e9846b1579483c9d307",
+    "scripts/physical.py": "5a3e72beccfb0dd38b5818b1a29870707887975cf6174a42fe8eb362b49153a2",
+    "scripts/run.py": "d112014c9796588e56a107ebbd3c596cf64a92acf1ed9ea01527e57158aa1404",
+    "src/closed_loop.py": "6b4de6d483f07046ad3dc712c7d8ef5cfbd832a57aa8c0b389f909dc0097cab3",
+    "src/conditioning.py": "0196b60cc9a8d58eb1a7621aecff36d44ee7ff73e3d5de30fbcb1816abbc39a9",
+    "src/contract.py": "b7427a761cfa55bdb5a8306c23b94a8ff1e1cbc75425eb0ec9ffb72e35fd9754",
+    "src/core.py": "59a03241fd3a161c5462b4722f45357f9e15f5ce46cbf517902300a7e9da3c61",
+    "src/momentum.py": "fb5c85c264ceb871249689c4b261662670214821318195139c9bce537b4938f8",
+    "src/performance.py": "cac9ec1a0d78aca9c9cf0648375f97f7611b52c65019be034fc89ed8c681103a",
+    "src/plant_high_order.py": "aa1bfde7be2e8280acb2e4767a7d7a68ce08a7c0623988dfb23d841534f5f4c9"
+  }
+}

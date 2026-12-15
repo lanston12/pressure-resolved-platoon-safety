@@ -1,0 +1,7 @@
+fault,unknown,recovery,held_rejections,domain_lost
+pending_commands,0,0,0,False
+hold_conflict,0,0,53,False
+entry_delay,6,4,0,False
+pressure_sensor,10,0,0,False
+epoch_expired,5,0,0,False
+adhesion,0,0,0,True

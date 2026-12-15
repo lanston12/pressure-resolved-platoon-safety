@@ -1,0 +1,34 @@
+{
+  "installed": 91563,
+  "suffix_violations": 0,
+  "prelude_violations": 0,
+  "tail_spacing_violations": 0,
+  "suffix_not_tight": 0,
+  "peaks": 53,
+  "dominant": {
+    "tire": 53
+  },
+  "local_refined_positive": 53,
+  "mixed_commands_500ms": 0,
+  "zero_speed": 0,
+  "max_identity_error": 8.881784197001252e-16,
+  "worker_in_progress": 5,
+  "formal_simulation": {
+    "relevant": 3150,
+    "censored": 64886,
+    "no_entry": 0,
+    "margin": 0.002999999999996561
+  },
+  "measured": {
+    "relevant": 252,
+    "censored": 12215,
+    "no_entry": 0,
+    "margin": 0.0029999999999998916
+  },
+  "all": {
+    "relevant": 3906,
+    "censored": 87657,
+    "no_entry": 0,
+    "margin": 0.002999999999996561
+  }
+}
